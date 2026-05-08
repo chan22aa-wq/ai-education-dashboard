@@ -1,0 +1,34 @@
+{
+  "sessions": [
+    { "id": "S01", "month": "5월", "date": "2026-05-04", "round": 1, "region": "서울", "venue": "서울 교육장", "track": "Track 1", "course": "기초", "people": 29, "satisfaction": 4.6, "questions": 3, "complaints": 0, "aiImprove": 34 },
+    { "id": "S02", "month": "5월", "date": "2026-05-07", "round": 2, "region": "경기", "venue": "경기 교육장", "track": "Track 1", "course": "심화", "people": 27, "satisfaction": 4.5, "questions": 2, "complaints": 1, "aiImprove": 31 },
+    { "id": "S03", "month": "5월", "date": "2026-05-11", "round": 3, "region": "춘천", "venue": "춘천 교육장", "track": "Track 2", "course": "프로젝트형", "people": 30, "satisfaction": 4.8, "questions": 5, "complaints": 0, "aiImprove": 42 },
+    { "id": "S04", "month": "5월", "date": "2026-05-15", "round": 4, "region": "강릉", "venue": "강릉 교육장", "track": "Track 1", "course": "기초", "people": null, "satisfaction": null, "questions": null, "complaints": null, "aiImprove": null },
+    { "id": "S05", "month": "5월", "date": "2026-05-20", "round": 5, "region": "대전", "venue": "대전 교육장", "track": "Track 1", "course": "심화", "people": null, "satisfaction": null, "questions": null, "complaints": null, "aiImprove": null },
+    { "id": "S06", "month": "5월", "date": "2026-05-24", "round": 6, "region": "대구", "venue": "대구 교육장", "track": "Track 2", "course": "프로젝트형", "people": null, "satisfaction": null, "questions": null, "complaints": null, "aiImprove": null }
+  ],
+  "issueDetails": [
+    { "id": 1, "sessionId": "S01", "type": "질의응답", "content": "생성형 AI 무료버전과 유료버전의 업무 활용 차이에 대한 문의", "status": "완료", "memo": "강사가 실습 예시로 답변" },
+    { "id": 2, "sessionId": "S01", "type": "질의응답", "content": "상세페이지 문구를 AI로 만들 때 저작권 문제가 있는지 문의", "status": "완료", "memo": "주의사항 안내" },
+    { "id": 3, "sessionId": "S02", "type": "질의응답", "content": "네이버 스마트스토어 상품명 개선에 AI를 적용하는 방법 문의", "status": "완료", "memo": "프롬프트 예시 제공" },
+    { "id": 4, "sessionId": "S02", "type": "불만사항", "content": "교육장 와이파이 접속이 불안정하여 실습 진행이 지연됨", "status": "조치중", "memo": "다음 회차 전 공유기 점검 필요" },
+    { "id": 5, "sessionId": "S03", "type": "질의응답", "content": "고객 리뷰를 엑셀로 정리한 뒤 AI로 요약 분석하는 방법 문의", "status": "완료", "memo": "실습 중 시연" }
+  ],
+  "manualKpis": [
+    { "name": "우수사례 도출", "target": 25, "current": 3, "unit": "건", "icon": "🏆" },
+    { "name": "온라인 라이브 강의 송출", "target": 30, "current": 2, "unit": "회", "icon": "📡" },
+    { "name": "사전 콘텐츠 제작 및 배포", "target": 10, "current": 4, "unit": "건", "icon": "🎬" },
+    { "name": "사후 콘텐츠 제작 및 배포", "target": 50, "current": 5, "unit": "건", "icon": "🎞️" },
+    { "name": "녹화본 콘텐츠 게시", "target": 20, "current": 2, "unit": "건", "icon": "📺" },
+    { "name": "참가자 사후관리", "target": 50, "current": 6, "unit": "건", "icon": "✅" },
+    { "name": "타 사업 연계 지원", "target": 50, "current": 1, "unit": "명", "icon": "🔗" }
+  ],
+  "venues": [
+    { "region": "서울", "venue": "서울 교육장", "x": 48, "y": 24 },
+    { "region": "경기", "venue": "경기 교육장", "x": 44, "y": 30 },
+    { "region": "춘천", "venue": "춘천 교육장", "x": 58, "y": 24 },
+    { "region": "강릉", "venue": "강릉 교육장", "x": 66, "y": 29 },
+    { "region": "대전", "venue": "대전 교육장", "x": 48, "y": 52 },
+    { "region": "대구", "venue": "대구 교육장", "x": 61, "y": 66 }
+  ]
+}

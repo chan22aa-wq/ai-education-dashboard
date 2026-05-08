@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 620" role="img" aria-label="대한민국 지도">
+  <rect width="460" height="620" rx="32" fill="#eef4ff"/>
+  <path d="M240 44 C286 72 313 112 320 157 C329 212 361 247 352 305 C344 356 318 376 320 426 C322 474 288 532 236 570 C208 548 186 505 180 458 C174 410 141 384 130 337 C119 286 150 247 143 198 C135 140 178 76 240 44Z" fill="#d8e5f5" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M211 83 C243 91 258 120 256 156 C255 188 276 212 296 234 C317 258 312 294 294 315 C275 337 279 365 291 394 C309 435 285 481 244 516" fill="none" stroke="#cbd5e1" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+  <path d="M160 236 C188 242 209 262 221 291 C231 317 253 328 284 325" fill="none" stroke="#cbd5e1" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="121" cy="478" r="20" fill="#d8e5f5" stroke="#94a3b8" stroke-width="3"/>
+  <text x="230" y="600" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#64748b">South Korea</text>
+</svg>
